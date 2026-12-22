@@ -53,7 +53,7 @@ This plugin is maintained by one person in their spare time.
 1. Install and enable the community plugin
    [BRAT](https://github.com/TfTHacker/obsidian42-brat).
 2. Run the command "BRAT: Add a beta plugin for testing".
-3. Enter `tanya-ok/capacity-tasks` and confirm.
+3. Enter `ownyoursystems/capacity-tasks` and confirm.
 4. Enable Capacity Tasks under Settings, Community plugins.
 
 BRAT installs from the latest GitHub release, which must carry
@@ -63,7 +63,7 @@ so until the first one use the manual install below.
 ## Install (manual, pre-release)
 
 ```sh
-git clone https://github.com/tanya-ok/capacity-tasks.git
+git clone https://github.com/ownyoursystems/capacity-tasks.git
 cd capacity-tasks
 pnpm install
 pnpm run build
